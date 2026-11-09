@@ -1,0 +1,6 @@
+env_sleep/
+data.db
+__pycache__/
+*.pyc
+.buildozer/
+bin/
