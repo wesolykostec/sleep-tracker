@@ -1,2 +1,2 @@
-# project-1
+# sleep-tracker
 Nasz pierwszy, przykładowy projekt
